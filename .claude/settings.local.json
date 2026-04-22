@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p ~/projetos-pain)",
+      "Read(//c/Users/HOLANDESA/**)",
+      "Bash(gh --version)"
+    ]
+  }
+}

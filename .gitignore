@@ -1,0 +1,19 @@
+# Dependencias
+node_modules
+
+# Build
+dist
+build
+
+# Ambiente (COFRE - nunca sobe)
+.env
+.env.local
+.env.production
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
+*.log
